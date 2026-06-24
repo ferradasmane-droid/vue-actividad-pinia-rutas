@@ -1,0 +1,28 @@
+{
+  "frameworks": [
+    {
+      "id": 1,
+      "nombre": "Vue.js",
+      "descripcion": "Framework progresivo para construir interfaces de usuario.",
+      "icono": "🟢"
+    },
+    {
+      "id": 2,
+      "nombre": "React",
+      "descripcion": "Librería de JavaScript para construir interfaces interactivas.",
+      "icono": "⚛️"
+    },
+    {
+      "id": 3,
+      "nombre": "Angular",
+      "descripcion": "Framework completo para aplicaciones web robustas.",
+      "icono": "🅰️"
+    },
+    {
+      "id": 4,
+      "nombre": "Svelte",
+      "descripcion": "Framework que compila los componentes a JavaScript optimizado.",
+      "icono": "🔥"
+    }
+  ]
+}
